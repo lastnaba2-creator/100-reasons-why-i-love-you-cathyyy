@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>100 Reasons Why I Love You ♡</title>
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         OPENING PAGE
+    ========================== -->
+    <section id="landingPage" class="landing-page">
+
+        <!-- BACKGROUND LIGHTS -->
+        <div class="background-blob blob-1"></div>
+        <div class="background-blob blob-2"></div>
+        <div class="background-blob blob-3"></div>
+
+
+        <!-- FLOATING DECORATIONS -->
+        <div class="floating-decor decor-1">✿</div>
+        <div class="floating-decor decor-2">✦</div>
+        <div class="floating-decor decor-3">✿</div>
+        <div class="floating-decor decor-4">♡</div>
+        <div class="floating-decor decor-5">✦</div>
+        <div class="floating-decor decor-6">✿</div>
+        <div class="floating-decor decor-7">♡</div>
+        <div class="floating-decor decor-8">✦</div>
+
+
+        <!-- ENVELOPE -->
+        <div class="envelope-scene">
+
+            <!-- LETTER -->
+            <div class="letter">
+
+                <h1 id="typingTitle">
+                    <span id="typingText"></span>
+                    <span class="cursor">|</span>
+                </h1>
+
+                <button id="openButton">
+                    OPEN
+                </button>
+
+            </div>
+
+
+            <!-- ENVELOPE PARTS -->
+            <div class="envelope-back"></div>
+            <div class="envelope-left"></div>
+            <div class="envelope-right"></div>
+            <div class="envelope-bottom"></div>
+
+        </div>
+
+
+        <!-- P.S. NOTE -->
+        <div class="ps-note">
+            <span>P.S. I love u ♡</span>
+        </div>
+
+
+        <!-- FLOWER -->
+        <div class="flower-decoration">
+
+            <div class="star-shape"></div>
+
+            <div class="flower">
+                <span class="petal petal-1"></span>
+                <span class="petal petal-2"></span>
+                <span class="petal petal-3"></span>
+                <span class="petal petal-4"></span>
+                <span class="petal petal-5"></span>
+                <span class="flower-center"></span>
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO STRIP -->
+        <div class="photo-strip">
+
+            <img src="images/photo1.jpg" alt="Memory 1">
+            <img src="images/photo2.jpg" alt="Memory 2">
+            <img src="images/photo3.jpg" alt="Memory 3">
+
+        </div>
+
+
+        <!-- HEART PHOTOS -->
+        <div class="heart-photos">
+
+            <div class="heart-frame heart-one">
+                <div class="heart-shape">
+                    <img src="images/photo4.jpg" alt="Memory">
+                </div>
+            </div>
+
+            <div class="heart-frame heart-two">
+                <div class="heart-shape">
+                    <img src="images/photo5.jpg" alt="Memory">
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         100 REASONS PAGE
+    ========================== -->
+    <section id="reasonsPage" class="reasons-page">
+
+        <!-- BACKGROUND DECORATIONS -->
+        <div class="reasons-decor reason-decor-1">✿</div>
+        <div class="reasons-decor reason-decor-2">✦</div>
+        <div class="reasons-decor reason-decor-3">♡</div>
+        <div class="reasons-decor reason-decor-4">✿</div>
+
+
+        <!-- BACK BUTTON -->
+        <button id="backButton" class="back-button">
+            ← Back
+        </button>
+
+
+        <!-- HEADER -->
+        <header class="reasons-header">
+
+            <p>made with lots of love ♡</p>
+
+            <h2>100 Reasons Why I Love You</h2>
+
+            <div class="header-line">
+                <span>✦</span>
+                <span>FOR CATHERINE</span>
+                <span>✦</span>
+            </div>
+
+        </header>
+
+
+        <!-- REASONS -->
+        <div id="reasonsList" class="reasons-list"></div>
+
+
+        <!-- FINAL MESSAGE -->
+        <div class="final-message">
+
+            <div class="final-heart">♡</div>
+
+            <h2>And Infinity More...</h2>
+
+            <p>
+                Because honestly, 100 reasons could never be enough.
+            </p>
+
+            <p class="final-small">
+                I just wanted you to have a little reminder
+                of how special you are to me.
+            </p>
+
+            <div class="final-stars">
+                ✦ ♡ ✦
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MUSIC
+    ========================== -->
+
+    <!--
+        IMPORTANT:
+        Put song.mp3 in the SAME folder as index.html
+    -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+
+    <!-- MUSIC BUTTON -->
+    <button
+        id="musicButton"
+        class="music-button"
+        type="button"
+        title="Play or pause our song"
+        aria-label="Play or pause our song"
+    >
+        <span class="music-icon">♫</span>
+        <span class="music-text">PLAY OUR SONG</span>
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
